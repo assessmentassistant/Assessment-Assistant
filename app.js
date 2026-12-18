@@ -56,8 +56,10 @@ function fallbackCopy(text) {
     ta.style.left = '-9999px';
     document.body.appendChild(ta);
     ta.select();
-    try { document.execCommand('copy'); } catch (_) { }
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (_) { }
     document.body.removeChild(ta);
+    return ok;
 }
 
 /* ---------- Success bar ---------- */
@@ -225,9 +227,7 @@ document.getElementById('link-clear')?.addEventListener('click', () => {
 
 document.getElementById('link-upper')?.addEventListener('click', () => {
     if (!editor) return;
-    const plainText = editor.innerText.trim().toUpperCase();
-    editor.innerHTML = '';
-    editor.appendChild(document.createTextNode(plainText));
+    editor.innerText = editor.innerText.trim().toUpperCase();
     save();
 });
 
