@@ -74,9 +74,6 @@ This turns a 10-minute write-up into roughly 30 seconds of clicking, and the fee
 - **Lock in** your times, then get desktop notifications when each break starts, even if the tab is hidden behind CAD. Notifications stay on screen until you dismiss them.
 - **WFM deep link** with today's date already filled in.
 
-### Dispatch Functions
-TBA
-
 ## Data & privacy notes
 
 Worth being upfront about, since this sits next to patient calls and I know concerns were raised regarding this already:
@@ -87,6 +84,6 @@ Worth being upfront about, since this sits next to patient calls and I know conc
 
 ## About
 
-Built by Tavaius W. (Tay), a HA, Coach and RD. This was developed mostly on days off and partly out of spite towards retyping the same sentence 40 times a shift, as well as SECAmb's lack of IG regarding note-taking. Channel 4 would have another field day.
+Built by Tavaius W. (Tay), a HA, Coach and former RD. This was developed mostly on days off and partly out of spite towards retyping the same sentence 40 times a shift, as well as SECAmb's lack of IG regarding note-taking. Channel 4 would have another field day.
 
 Feedback and ideas are very welcome.
