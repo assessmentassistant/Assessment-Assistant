@@ -33,10 +33,11 @@ document.querySelectorAll('.theme-btn').forEach(btn => {
 function copyToClipboard(text, onSuccess) {
     if (!text) return;
     const done = () => { if (onSuccess) onSuccess(); };
+    const fail = () => alert('Error - please try again.');
     if (navigator.clipboard?.writeText) {
-        navigator.clipboard.writeText(text).then(done).catch(() => { fallbackCopy(text); done(); });
+        navigator.clipboard.writeText(text).then(done).catch(() => { fallbackCopy(text) ? done() : fail(); });
     } else {
-        fallbackCopy(text); done();
+        fallbackCopy(text) ? done() : fail();
     }
 }
 
